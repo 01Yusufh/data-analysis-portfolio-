@@ -12,7 +12,7 @@ This project explores the New York City Airbnb listings dataset to understand th
 
 The project was developed using Tableau Desktop and published on Tableau Public through four interactive dashboards.
 
-![NYC Airbnb Market Overview](Screenshots/Dashboard-1-Market-Overview.png)
+![NYC Airbnb Market Overview](screenshots/dashboard-1-market-overview.png)
 
 ## Project Objectives
 
@@ -141,13 +141,13 @@ Key analysis:
 ## Dashboard Previews
 
 ### Pricing & Neighbourhoods
-![Pricing & Neighbourhoods](Screenshots/Dashboard-2-Pricing-Neighbourhoods.png)
+![Pricing & Neighbourhoods](screenshots/dashboard-2-pricing-neighbourhoods.png)
 
 ### Supply & Hosts
-![Supply & Hosts](Screenshots/Dashboard-3-Supply-Hosts.png)
+![Supply & Hosts](screenshots/dashboard-3-supply-hosts.png)
 
 ### Stay Rules & Licensing
-![Stay Rules & Licensing](Screenshots/Dashboard-4-Stay-Rules-Licensing.png)
+![Stay Rules & Licensing](screenshots/dashboard-4-stay-rules-licensing.png)
 
 ## Project Structure
 
