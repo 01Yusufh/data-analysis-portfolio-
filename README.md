@@ -36,6 +36,7 @@ I am an aspiring Data Analyst passionate about turning raw data into meaningful 
 
 ### tableau
 - [new-york-city-airbnb-market-analysis-1](https://github.com/01Yusufh/data-analysis-portfolio-/tree/main/Tableau/airbnb-dashboard-1)
+- [nyc-airbnb-market-analysis](https://github.com/01Yusufh/data-analysis-portfolio-/tree/main/Tableau/nyc_airbnb_market_analysis)
 
 ## Skills
 
